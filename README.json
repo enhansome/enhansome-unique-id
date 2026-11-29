@@ -49,7 +49,7 @@
                 "open_issues": 2,
                 "owner": "ai",
                 "repo": "nanoid",
-                "stars": 27149,
+                "stars": 27148,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:34:54.648Z"
@@ -509,7 +509,7 @@
                 "id": 244990077,
                 "language": "JavaScript",
                 "license": null,
-                "last_commit": "2026-11-27T21:49:45Z",
+                "last_commit": "2026-11-28T18:39:35Z",
                 "open_issues": 2,
                 "owner": "microprediction",
                 "repo": "muid",
@@ -541,7 +541,7 @@
                 "open_issues": 30,
                 "owner": "segmentio",
                 "repo": "ksuid",
-                "stars": 5271,
+                "stars": 5270,
                 "topics": [
                   "coordination",
                   "go",
@@ -648,7 +648,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:09:46.827Z",
+    "last_updated": "2026-11-29T12:23:01.081Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Unique IDs",
